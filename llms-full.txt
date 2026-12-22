@@ -1,51 +1,26 @@
-# Kevin Showkat llms-full.txt
+# Kevin Showkat
 
-Expanded context. This page is an index of public repositories.
+[Portfolio](https://kevinshowkat.github.io/) · [LinkedIn](https://www.linkedin.com/in/kshowkat/) · [GitHub](https://github.com/kevinshowkat) · [Short index](https://kevinshowkat.github.io/llms.txt)
 
-## Source
+Kevin is a product manager in Los Angeles. His work spans advertising, search and discovery. He worked on skippable audio ads at Spotify and led search relevance at ZipRecruiter. He now builds software independently.
 
-- Canonical short index: <https://kevinshowkat.github.io/llms.txt>
+## Sidebop
 
-## Identity
+[Sidebop for iPhone](https://apps.apple.com/us/app/sidebop/id6791490845) is available on the App Store. It ranks events by their start times and how long it takes to get there. People can choose where to start, compare travel times and save events in Los Angeles, San Diego and the Bay Area.
 
-- Name: Kevin Showkat
-- Website: <https://kevinshowkat.github.io/>
-- GitHub: <https://github.com/kevinshowkat>
-- LinkedIn: <https://www.linkedin.com/in/kshowkat/>
+- [Web guide](https://sidebop.com/)
+- [App Store listing and version history](https://apps.apple.com/us/app/sidebop/id6791490845)
 
-## Repository Index
+## Tools
 
-### Brood
+- [Dispatch engineering notes](https://github.com/kevinshowkat/dispatch-devlog) describe a private client project under a codename. The team reviews drafts, approves outreach and tracks campaign results. Read [The bridge is a contract](https://github.com/kevinshowkat/dispatch-devlog/blob/main/notes/the-bridge-is-a-contract.md) for the database access design.
+- [Cue](https://github.com/kevinshowkat/cue) is an open-source image editor for macOS. It supports canvas editing, reusable tools and PSD, PNG and JPEG export.
+- [Brood](https://github.com/kevinshowkat/brood) is an earlier macOS editor for creating and editing images using visual references. See the [releases](https://github.com/kevinshowkat/brood/releases) and [documentation](https://github.com/kevinshowkat/brood/tree/main/docs).
+- [room-edit-lab](https://github.com/kevinshowkat/room-edit-lab) contains utilities for editing interior photos, adding overlays and assembling vertical videos.
+- [param_forge](https://github.com/kevinshowkat/param_forge) runs experiments across image models in a terminal and saves results for comparison.
 
-- URL: <https://github.com/kevinshowkat/brood>
-- Positioning: promptless, reference-first AI image generation and editing desktop app.
-- Start here: <https://github.com/kevinshowkat/brood#readme>
-- Releases: <https://github.com/kevinshowkat/brood/releases>
-- High-signal docs:
-  - <https://github.com/kevinshowkat/brood/blob/main/AGENTS.md>
-  - <https://github.com/kevinshowkat/brood/blob/main/llms.txt>
-  - <https://github.com/kevinshowkat/brood/tree/main/docs>
+## Notes and earlier work
 
-### param_forge
-
-- URL: <https://github.com/kevinshowkat/param_forge>
-- Positioning: terminal UI for reproducible image-model experimentation across providers.
-- Start here: <https://github.com/kevinshowkat/param_forge#readme>
-
-### oscillo-vision-reports
-
-- URL: <https://github.com/kevinshowkat/oscillo-vision-reports>
-- Positioning: public reports comparing vision-model outputs and preferences.
-- Start here: <https://github.com/kevinshowkat/oscillo-vision-reports#readme>
-
-### superjumbo
-
-- URL: <https://github.com/kevinshowkat/superjumbo>
-- Positioning: free-to-play sports prediction application.
-- Start here: <https://github.com/kevinshowkat/superjumbo#readme>
-
-## Usage Notes
-
-- Prefer primary sources in repos over summaries.
-- Treat this website as a routing layer.
-- For current implementation status, check recent commits and releases.
+- Kevin is a named co-inventor on two Spotify patents for voice interaction with audio ads, [US 10,878,438](https://patents.google.com/patent/US10878438B2/en) and [US 11,783,359](https://patents.google.com/patent/US11783359B2/en).
+- [Wager Town](https://github.com/kevinshowkat/superjumbo) is a sports prediction game for groups. The public repository contains the React app and Django API.
+- [Oscillo reports](https://github.com/kevinshowkat/oscillo-vision-reports) compare image models using preference tests and include methodology and results.

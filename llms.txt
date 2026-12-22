@@ -1,50 +1,25 @@
 # Kevin Showkat
 
-> Public project index.
+> Product manager in Los Angeles working on advertising, search and discovery. Kevin worked on skippable audio ads at Spotify and led search relevance at ZipRecruiter. He now builds products independently.
 
-## Primary Profile
+## Profile
 
-- GitHub: <https://github.com/kevinshowkat>
-- LinkedIn: <https://www.linkedin.com/in/kshowkat/>
-- Website: <https://kevinshowkat.github.io/>
+- [Portfolio](https://kevinshowkat.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/kshowkat/)
+- [GitHub](https://github.com/kevinshowkat)
+- [Project details and references](https://kevinshowkat.github.io/llms-full.txt)
 
-## Public Projects
+## Featured app
 
-- [meerkat-app](https://github.com/kevinshowkat/meerkat-app)
-  - Engineering devlog for Meerkat, a closed-source iOS social app (the group chat with a score).
-  - Start here: <https://github.com/kevinshowkat/meerkat-app#readme>
+- [Sidebop on the App Store](https://apps.apple.com/us/app/sidebop/id6791490845) helps people find events they can reach in time in Los Angeles, San Diego and the Bay Area.
+- [Sidebop web guide](https://sidebop.com/)
 
-- [Sidebop](https://sidebop.com)
-  - Native iOS guide to source-backed things to do soon in Los Angeles, with personalized lanes, parking guidance, saves, sharing, and a recommendation inbox.
-  - Status: iOS client in development; web guide live.
+## Projects and notes
 
-- [dispatch-devlog](https://github.com/kevinshowkat/dispatch-devlog)
-  - Engineering devlog for a customer-acquisition control plane (Dispatch is a codename; the app is private).
-  - Start here: <https://github.com/kevinshowkat/dispatch-devlog#readme>
-
-- [Cue](https://github.com/kevinshowkat/cue)
-  - Image-first desktop workstation for canvas editing and reproducible exports.
-  - Start here: <https://github.com/kevinshowkat/cue#readme>
-
-- [Brood](https://github.com/kevinshowkat/brood)
-  - Promptless, reference-first AI image generation and editing for developers.
-  - Start here: <https://github.com/kevinshowkat/brood#readme>
-  - Releases: <https://github.com/kevinshowkat/brood/releases>
-
-- [param_forge](https://github.com/kevinshowkat/param_forge)
-  - Terminal UI for cross-provider image-model experimentation.
-  - Start here: <https://github.com/kevinshowkat/param_forge#readme>
-
-- [oscillo-vision-reports](https://github.com/kevinshowkat/oscillo-vision-reports)
-  - Public reports comparing image-model behavior and preference outcomes.
-  - Start here: <https://github.com/kevinshowkat/oscillo-vision-reports#readme>
-
-- [superjumbo](https://github.com/kevinshowkat/superjumbo)
-  - Free-to-play sports prediction app.
-  - Start here: <https://github.com/kevinshowkat/superjumbo#readme>
-
-## Notes
-
-- This site is an index. Follow each project link for the public product, repository, or primary docs.
-- Prefer linked product sites, repository README files, releases, and commit history for current status.
-- Expanded version: <https://kevinshowkat.github.io/llms-full.txt>
+- [Dispatch](https://github.com/kevinshowkat/dispatch-devlog) documents the design of a private outreach tool.
+- [Cue](https://github.com/kevinshowkat/cue) is an open-source image editor for Mac.
+- [Brood](https://github.com/kevinshowkat/brood) is an earlier editor that uses reference images.
+- [room-edit-lab](https://github.com/kevinshowkat/room-edit-lab) includes image and video tools.
+- [param_forge](https://github.com/kevinshowkat/param_forge) compares image models in a terminal.
+- [Oscillo](https://github.com/kevinshowkat/oscillo-vision-reports) publishes image preference tests.
+- [Wager Town](https://github.com/kevinshowkat/superjumbo) is a sports prediction game for groups.

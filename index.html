@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kevin Showkat</title>
+  <title>Kevin Showkat | Product Manager in Los Angeles</title>
   <meta
     name="description"
-    content="Kevin Showkat builds and ships software end to end: Sidebop and Meerkat on iOS, a customer-acquisition control plane, and desktop tools for visual AI."
+    content="Kevin Showkat is a product manager in Los Angeles. He built Sidebop for iPhone and worked on ads at Spotify and search at ZipRecruiter."
   >
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://kevinshowkat.github.io/">
@@ -19,18 +19,18 @@
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Kevin Showkat">
-  <meta property="og:title" content="Kevin Showkat">
+  <meta property="og:title" content="Kevin Showkat | Product Manager">
   <meta
     property="og:description"
-    content="Ships software end to end: Sidebop and Meerkat on iOS, a customer-acquisition control plane, and desktop tools for visual AI."
+    content="Kevin Showkat is a product manager in Los Angeles. He built Sidebop for iPhone and worked on ads at Spotify and search at ZipRecruiter."
   >
   <meta property="og:url" content="https://kevinshowkat.github.io/">
 
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Kevin Showkat">
+  <meta name="twitter:title" content="Kevin Showkat | Product Manager">
   <meta
     name="twitter:description"
-    content="Ships software end to end: Sidebop and Meerkat on iOS, a customer-acquisition control plane, and desktop tools for visual AI."
+    content="Kevin Showkat is a product manager in Los Angeles. He built Sidebop for iPhone and worked on ads at Spotify and search at ZipRecruiter."
   >
 
   <script type="application/ld+json">
@@ -38,6 +38,8 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Kevin Showkat",
+    "jobTitle": "Product Manager",
+    "knowsAbout": ["Advertising", "Search relevance", "Product discovery"],
     "url": "https://kevinshowkat.github.io/",
     "sameAs": [
       "https://github.com/kevinshowkat",
@@ -53,19 +55,19 @@
       --panel: #10131a;
       --bar: #1a1f2a;
       --ink: #d9dbd6;
-      --mute: #7c8188;
-      --line: #262a33;
+      --mute: #a9b1c0;
+      --line: #303746;
       --acid: #c8ff4d;
       --heat: #ff5d3a;
       --cobalt: #6d84ff;
       --chrome-a: #f4f6fb;
       --chrome-b: #8d96ad;
-      --max: 900px;
+      --max: 968px;
       --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    html { scroll-padding-top: 18px; }
 
     body {
       background: var(--bg);
@@ -88,26 +90,14 @@
     a { color: var(--acid); text-decoration: none; border-bottom: 1px solid rgba(200,255,77,.35); }
     a:hover { color: var(--bg); background: var(--acid); border-bottom-color: var(--acid); }
 
-    .wrap { max-width: var(--max); margin: 0 auto; padding: 46px 20px 40px; position: relative; z-index: 3; }
-
-    /* ── ticker ── */
-    .ticker {
-      overflow: hidden; white-space: nowrap;
-      border: 1px solid var(--line);
-      background: var(--panel);
-      font-size: 12px; letter-spacing: .12em;
-      color: var(--mute);
-      margin-bottom: 34px;
-      user-select: none;
-    }
-    .ticker__inner {
-      display: inline-block; padding: 7px 0;
-      animation: ticker 26s linear infinite;
-    }
-    .ticker b { color: var(--acid); font-weight: 600; }
-    .ticker i { color: var(--heat); font-style: normal; }
-    @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-    @media (prefers-reduced-motion: reduce) { .ticker__inner { animation: none; } }
+    a:focus-visible { outline: 2px solid var(--acid); outline-offset: 4px; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 28px 24px 40px; position: relative; z-index: 3; }
+    nav { display: flex; align-items: center; gap: 8px 22px; flex-wrap: wrap; font-size: 14px; margin-bottom: 22px; }
+    nav a { padding-block: 4px; border: 0; }
+    nav a:first-child { margin-right: auto; color: var(--ink); }
+    nav a:first-child:hover { color: var(--bg); }
+    nav span { color: var(--heat); }
+    nav a:hover span { color: inherit; }
 
     /* ── window chrome ── */
     .win {
@@ -131,41 +121,41 @@
     .win__bar .dots i:nth-child(1) { background: var(--heat); }
     .win__bar .dots i:nth-child(2) { background: var(--acid); }
     .win__bar .dots i:nth-child(3) { background: var(--cobalt); }
-    .win__bar .x { margin-left: auto; color: var(--mute); }
-    .win__body { padding: 20px 22px; }
-
-    header.win .win__body { padding: 26px 22px; }
+    .win__bar .x { margin-left: auto; }
+    .win__body { padding: 23px 24px; }
+    header .win__body { position: relative; overflow: hidden; padding: 28px 32px 30px; }
     h1 {
-      font-size: clamp(30px, 6vw, 44px);
-      font-weight: 700; letter-spacing: -0.02em; color: #f2f3ef;
-      text-shadow: 1px 0 0 rgba(255,93,58,.55), -1px 0 0 rgba(77,210,255,.45);
+      font-size: clamp(30px, 5vw, 46px); line-height: 1.15; text-transform: lowercase;
+      font-weight: 700; letter-spacing: -.04em; color: #f2f3ef;
+      text-shadow: 1px 0 rgba(255,93,58,.55), -1px 0 rgba(77,210,255,.45);
     }
-    .tag { color: var(--mute); margin-top: 10px; max-width: 62ch; }
-    .cursor::after { content: "▌"; color: var(--acid); animation: blink 1.15s steps(1) infinite; }
-    @keyframes blink { 50% { opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) { .cursor::after { animation: none; } }
-
-    section { margin-top: 44px; }
+    h1::after { content: ""; display: inline-block; width: .42em; height: .85em; margin-left: .18em; vertical-align: -.07em; background: var(--acid); }
+    .role { color: var(--acid); font-size: 14px; margin-top: 8px; }
+    .role span::before { content: "· "; }
+    .bio { max-width: min(58ch, 65%); margin-top: 15px; text-wrap: pretty; }
+    .skyline { position: absolute; right: 0; bottom: 0; width: 34%; height: auto; }
+    section { margin-top: 34px; }
     h2 {
       font-size: 13px; font-weight: 600; color: var(--mute);
-      text-transform: lowercase; letter-spacing: .14em; margin-bottom: 16px;
+      text-transform: lowercase; letter-spacing: .14em; margin-bottom: 13px;
     }
     h2::before { content: "[ "; color: var(--heat); }
     h2::after  { content: " ]"; color: var(--heat); }
+    .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .card, .card .win__body { display: flex; flex-direction: column; align-items: flex-start; }
+    .card .win__bar { align-self: stretch; }
+    .card .win__body { flex: 1; width: 100%; }
+    .card { margin: 0; }
+    #sidebop .win__body { padding: 26px 32px; position: relative; overflow: hidden; }
+    #sidebop p { width: min(61ch, 66%); }
+    .route { position: absolute; right: 0; inset-block: 0; height: 100%; width: 34%; pointer-events: none; }
+    h3 { font-size: 1rem; line-height: 1; }
+    #tools h3 { min-height: 50px; display: flex; align-items: center; }
 
     /* ── vintage wordmarks ── */
     .mark { font-weight: 800; line-height: 1; display: inline-block; }
 
-    /* meerkat: IBM-slice stripes in cobalt */
-    .mark--meerkat {
-      font-size: 40px; letter-spacing: .01em;
-      background: repeating-linear-gradient(180deg,
-        var(--cobalt) 0 4px, transparent 4px 7px);
-      -webkit-background-clip: text; background-clip: text;
-      color: transparent;
-    }
-
-    /* sidebop: LA-night marquee in acid + mint */
+    /* Sidebop */
     .mark--sidebop {
       font-size: 38px; letter-spacing: .06em;
       background: linear-gradient(180deg, var(--acid) 0 62%, #73d99c 62% 100%);
@@ -174,7 +164,7 @@
       filter: drop-shadow(3px 3px 0 #173d35);
     }
 
-    /* dispatch: heat block with worm-ish rounding */
+    /* Dispatch */
     .mark--dispatch {
       font-size: 34px; letter-spacing: .06em; color: var(--heat);
       border: 3px solid var(--heat); border-radius: 999px;
@@ -190,187 +180,228 @@
       color: transparent;
     }
 
-    .est { font-size: 10.5px; letter-spacing: .3em; color: var(--mute); text-transform: uppercase; margin-top: 6px; }
-    .tm { font-size: 55%; vertical-align: super; }
-
-    .card p { color: var(--mute); margin-top: 12px; }
+    .est { font-size: 11px; letter-spacing: .14em; color: var(--mute); text-transform: uppercase; margin-top: 10px; }
+    .card p { color: var(--mute); margin-top: 13px; }
     .card p b { color: var(--ink); font-weight: 600; }
-    .links { margin-top: 12px; font-size: 13.5px; }
-    .links a { margin-right: 18px; }
-    .status { color: var(--acid); font-size: 12.5px; letter-spacing: .06em; margin-top: 10px; }
-    .status::before { content: "▲ "; color: var(--heat); }
-    .chip {
-      font-size: 11px; font-weight: 600; color: var(--heat);
-      border: 1px solid var(--heat); padding: 1px 7px; margin-left: 10px;
-      letter-spacing: .08em; vertical-align: 6px; white-space: nowrap;
-    }
-
+    #elsewhere .links { padding-top: 0; }
+    .links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 17px; font-size: 14px; padding-top: 18px; margin-top: auto; }
+    .store { font-weight: 700; padding: 7px 12px; border: 1px solid var(--acid); }
+    .store::after { content: " ↗"; }
+    .store:hover { color: var(--bg); background: var(--acid); }
     ul.plain { list-style: none; }
-    ul.plain li { padding: 7px 0; border-bottom: 1px dashed var(--line); color: var(--mute); }
+    ul.plain li { padding: 11px 0; border-bottom: 1px dashed var(--line); color: var(--mute); }
     ul.plain li:last-child { border-bottom: 0; }
-
-    /* ── logo stickers, slapped on the windows ── */
-    .win { position: relative; }
-    .stickerfield { position: absolute; inset: 0; z-index: 4; pointer-events: none; }
-    .stickerfield .sticker { pointer-events: auto; }
-    .sticker {
-      position: absolute;
-      transform: rotate(var(--r, 0deg));
-      animation: bob 5.6s ease-in-out infinite;
-      animation-delay: var(--d, 0s);
-      z-index: 4;
-    }
-    .sticker img { height: var(--h, 38px); width: auto; max-width: 110px; object-fit: contain; display: block; }
+    .more { margin-top: 15px; }
+    .stickerfield { display: flex; flex-wrap: wrap; justify-content: space-around; gap: 18px; align-items: center; margin: 38px 0 24px; }
+    .sticker { transform: rotate(var(--r, 0deg)); }
+    .sticker img { width: auto; height: min(var(--h), 32px); max-width: 68px; object-fit: contain; display: block; }
     .sticker img.inv { filter: brightness(0) invert(1); opacity: .92; }
-    @keyframes bob { 0%,100% { translate: 0 0; } 50% { translate: 0 -4px; } }
-    @media (prefers-reduced-motion: reduce) { .sticker { animation: none; } }
-    @media (max-width: 700px) {
-      .sticker { position: static; display: inline-flex; margin: 10px 10px 0 0; transform: rotate(var(--r,0deg)); }
-      .stickerfield { position: static; margin: 12px 0 0; }
-      .win__body { padding-right: 22px !important; }
-    }
-    .win__body { padding-right: 110px; }
-    header.win .win__body { padding-right: 130px; }
-
-    /* ── checkerboard trim + counter ── */
     .checker {
-      height: 14px; margin-top: 64px;
-      background: repeating-conic-gradient(var(--acid) 0% 25%, transparent 0% 50%) 0 0 / 14px 14px;
+      height: 10px; margin-top: 30px;
+      background: repeating-conic-gradient(var(--acid) 0% 25%, transparent 0% 50%) 0 0 / 10px 10px;
       opacity: .5;
     }
-    footer {
-      padding-top: 16px; color: var(--mute); font-size: 12.5px;
-      display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px;
+    footer { padding-top: 16px; color: var(--mute); font-size: 13px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+    footer span { margin-right: auto; }
+    @media (max-width: 780px) {
+      .pair { grid-template-columns: minmax(0, 1fr); }
+      .wrap { padding: 20px 16px 30px; }
+      .win__body, header .win__body, #sidebop .win__body { padding: 20px; }
+      .route { display: none; }
+      #sidebop p { width: auto; }
+      .stickerfield { display: grid; grid-template-columns: repeat(6, 1fr); justify-items: center; gap: 18px 8px; }
+      .sticker img { max-width: 42px; height: min(var(--h), 27px); }
+      #tools h3 { min-height: auto; }
     }
-    footer span { color: #4c515a; }
-    .counter { display: inline-flex; gap: 2px; margin-left: 4px; }
-    .counter b {
-      background: #000; color: var(--acid); border: 1px solid var(--line);
-      font-size: 11px; padding: 0 4px; font-weight: 600;
+    @media (max-width: 660px) {
+      nav { font-size: 13px; gap: 6px 13px; margin-bottom: 14px; }
+      nav a:first-child { display: none; }
+      nav a:last-child { margin-left: auto; }
+      .bio { max-width: none; }
+      .skyline { position: relative; display: block; width: 180px; margin: 2px -20px -20px auto; }
+      .role { font-size: 13px; }
+      section { margin-top: 26px; }
+      .win__bar { font-size: 11px; }
+      .mark--dispatch { font-size: 30px; }
+      footer span { width: 100%; }
     }
+    @media (max-width: 420px) {
+      .role span { display: block; }
+      .role span::before { content: none; }
+      .links { gap: 12px; }
+      .store { font-size: 13px; padding-inline: 9px; }
+      .win__bar { letter-spacing: .05em; }
+    }
+    @media (max-width: 360px) {
+      .wrap { padding-inline: 11px; }
+      .win__body, header .win__body, #sidebop .win__body { padding-inline: 15px; }
+      .win__bar { font-size: 10px; }
+      nav { gap: 10px; font-size: 12px; }
+      .sticker img { max-width: 35px; }
+    }
+    @media (forced-colors: active) { .mark { color: CanvasText; } }
   </style>
 </head>
-<body>
-  <div class="wrap">
+<body id="top">
+  <main class="wrap">
 
-    <div class="ticker" aria-hidden="true"><div class="ticker__inner">
-      <b>MEERKAT</b> — live on the app store <i>✦</i> <b>SIDEBOP</b> — source-backed LA plans <i>✦</i> <b>DISPATCH</b> — in production, revenue-generating <i>✦</i> <b>CUE</b> — image-first desktop workstation <i>✦</i> 120+ testflight builds <i>✦</i> static html <i>✦</i>&nbsp;
-      <b>MEERKAT</b> — live on the app store <i>✦</i> <b>SIDEBOP</b> — source-backed LA plans <i>✦</i> <b>DISPATCH</b> — in production, revenue-generating <i>✦</i> <b>CUE</b> — image-first desktop workstation <i>✦</i> 120+ testflight builds <i>✦</i> static html <i>✦</i>&nbsp;
-    </div></div>
+    <nav aria-label="Portfolio">
+      <a href="#top"><span>~/</span>kevin</a>
+      <a href="#now">sidebop</a>
+      <a href="#tools">tools</a>
+      <a href="#receipts">notes</a>
+      <a href="#elsewhere">contact</a>
+      <a href="https://www.linkedin.com/in/kshowkat/">linkedin ↗</a>
+    </nav>
 
     <header class="win">
-      <div class="win__bar"><span class="dots"><i></i><i></i><i></i></span> kevinshowkat.exe <span class="x">✕</span></div>
+      <div class="win__bar"><span class="dots"><i></i><i></i><i></i></span> kevinshowkat.exe <span class="x">los angeles, ca</span></div>
       <div class="win__body">
-        <h1>kevin showkat</h1>
-        <p class="tag">builds and ships software end to end — iOS, backend, infrastructure, release. modern toolbox, old-fashioned accountability: everything specced, reviewed, and verified before it ships.</p>
-        <p class="tag cursor" style="margin-top:4px">receipts over vibes.</p>
+        <h1>Kevin Showkat</h1>
+        <p class="role">Product Manager <span>Ads, Search &amp; Discovery</span></p>
+        <p class="bio">I worked on skippable audio ads at Spotify and led search relevance at ZipRecruiter. Now I build products independently.</p>
+        <svg class="skyline" viewBox="0 0 160 95" aria-hidden="true" shape-rendering="crispEdges">
+          <defs>
+            <linearGradient id="sunset" x2="0" y2="1">
+              <stop stop-color="#ffe385"/><stop offset=".8" stop-color="#ff5d3a"/>
+            </linearGradient>
+            <pattern id="windows" width="5" height="6" patternUnits="userSpaceOnUse">
+              <path fill="#93aaff" d="M0 1h2v2H0z"/>
+            </pattern>
+            <g id="palm" fill="#0a0b0e">
+              <path d="M0 0h3v14h2v19h2v25H1V34H0V17h-1z"/>
+              <path d="M0 0v-5h-4v-3h-9v2h5v3h-9v2h-4v4h7V1h7v2h-5v3h-3v5h3V8h4V6h4v7h3V6h3v3h4v5h3V7H7V4h5v2h5v3h3V4h-3V1h-5v-4H7v-2h4v-3h7v-2H7v2H3v5H1v3z"/>
+            </g>
+          </defs>
+          <g fill="#aab7ff"><path d="M12 48h1v1h-1zM32 12h1v1h-1zM113 22h1v1h-1zM146 7h1v1h-1zM48 32h2v1h-2zM25 38h1v1h-1z"/></g>
+          <path fill="#c8ff4d" d="M53 11h1v3h3v1h-3v3h-1v-3h-3v-1h3zM132 20h1v2h2v1h-2v2h-1v-2h-2v-1h2z"/>
+          <circle cx="82" cy="46" r="26" fill="url(#sunset)"/>
+          <path fill="#10131a" d="M55 40h54v1H55zM55 45h54v1H55zM55 50h54v2H55zM55 56h54v3H55zM55 63h54v4H55z"/>
+          <path fill="#383c70" d="M0 80h10v-5h10v-4h8v-5h6v-3h8v4h9v3h14v-4h14v-5h7v-4h7v-4h8v4h9v5h14v-6h8v-4h8v-6h9v5h11v44H0z"/>
+          <path fill="#252b4b" d="M0 89h18V78h7v-7h9v13h7V66h7v-6h10v22h8V71h7v-6h8v-4h9v19h8V56h5v-5h1V40h2v11h2v5h4v26h4V65h6v-7h10v20h8v-8h20v25H0z"/>
+          <path fill="url(#windows)" d="M47 65h10v12H47zM101 61h9v20h-9zM123 64h8v10h-8zM25 76h8v5h-8z"/>
+          <path fill="#151927" d="M0 92h12v-6h12v4h8V77h9v7h11v-4h11v5h10V75h6v-6h9v13h10v-6h8v9h7v-7h11v5h8v-9h14v-4h14v25H0z"/>
+          <path fill="#ffab63" d="M34 80h3v1h-3zM81 72h4v1h-4zM83 77h2v1h-2zM97 80h3v1h-3zM57 84h2v1h-2zM136 80h3v1h-3z"/>
+          <use href="#palm" transform="translate(130 41)"/>
+          <use href="#palm" transform="translate(149 65) scale(-.63 .63)"/>
+          <use href="#palm" transform="translate(28 68) scale(.5 .5)"/>
+          <path fill="#0a0b0e" d="M0 95h160v-9h-28v2h-26v2H68v-2H39v3H13v2H0z"/>
+        </svg>
       </div>
     </header>
-    <div class="stickerfield">
-      <figure class="sticker" title="claude — in the toolbox" style="--r:7deg; --d:-1.2s; --h:46px; top:3.5%; right:84px;"><img src="assets/logos/anthropic-white.svg" alt="Anthropic — Claude, in the toolbox"></figure>
-      <figure class="sticker" title="postgres" style="--r:-6deg; --d:-2.8s; --h:34px; top:11%; right:50px;"><img src="assets/logos/postgresql.svg" alt="PostgreSQL"></figure>
-      <figure class="sticker" title="aws — app runner · rds · s3 · lambda" style="--r:5deg; --d:-1.9s; --h:36px; top:18.5%; right:116px;"><img class="inv" src="assets/logos/aws.svg" alt="AWS — App Runner, RDS, S3, Lambda"></figure>
-      <figure class="sticker" title="ios · swiftui" style="--r:-8deg; --d:-.6s; --h:48px; top:26%; right:54px;"><img src="assets/logos/apple-rainbow.svg" alt="Apple — iOS, SwiftUI"></figure>
-      <figure class="sticker" title="stripe" style="--r:8deg; --d:-.9s; --h:28px; top:33.5%; right:60px;"><img src="assets/logos/stripe.svg" alt="Stripe"></figure>
-      <figure class="sticker" title="receipts live here" style="--r:-9deg; --d:-3.4s; --h:38px; top:41%; right:130px;"><img src="assets/logos/github-white.svg" alt="GitHub — receipts live here"></figure>
-      <figure class="sticker" title="gemini" style="--r:4deg; --d:-2.5s; --h:36px; top:48.5%; right:50px;"><img src="assets/logos/google-retro.svg" alt="Google — Gemini"></figure>
-      <figure class="sticker" title="rust · tauri · macos" style="--r:-6deg; --d:-1.4s; --h:34px; top:56%; right:112px;"><img src="assets/logos/rust-white.svg" alt="Rust — desktop apps"></figure>
-      <figure class="sticker" title="codex · agents sdk" style="--r:5deg; --d:-2.2s; --h:30px; top:63.5%; right:56px;"><img class="inv" src="assets/logos/openai.svg" alt="OpenAI — Codex and the Agents SDK"></figure>
-      <figure class="sticker" title="square, inc." style="--r:-5deg; --d:-3.8s; --h:18px; top:71%; right:120px;"><img class="inv" src="assets/logos/square.svg" alt="Square"></figure>
-      <figure class="sticker" title="vercel — hosting" style="--r:6deg; --d:-3.2s; --h:26px; top:78.5%; right:64px;"><img src="assets/logos/vercel-white.svg" alt="Vercel — hosting"></figure>
-      <figure class="sticker" title="node 22" style="--r:-7deg; --d:-4.1s; --h:32px; top:86%; right:104px;"><img src="assets/logos/nodejs-green.svg" alt="Node.js 22"></figure>
-    </div>
 
     <section id="now">
-      <h2>now shipping</h2>
-
-      <div class="win card">
-        <div class="win__bar"><span class="dots"><i></i><i></i><i></i></span> meerkat.app <span class="x">✕</span></div>
+      <h2>Featured app</h2>
+      <article class="win card" id="sidebop">
+        <div class="win__bar"><span class="dots"><i></i><i></i><i></i></span> sidebop.ipa <span class="x" aria-hidden="true">✕</span></div>
         <div class="win__body">
-          <span class="mark mark--meerkat">MEERKAT</span>
-          <div class="est">est. 2026 · los angeles</div>
-          <p><b>the group chat with a score.</b> An iOS app where friends rate everyday stuff from 0 to 10 and see how the group lands. Built with SwiftUI at a 120Hz interaction budget, backed by Node/Postgres on AWS.</p>
-          <p class="status">live on the app store · current release in review · 120+ builds</p>
-          <p class="links">
-            <a href="https://github.com/kevinshowkat/meerkat-app">devlog</a>
-            <a href="https://github.com/kevinshowkat/meerkat-app/blob/main/notes/shimmer-free-scrolling.md">note: shimmer-free scrolling</a>
-          </p>
+          <h3><span class="mark mark--sidebop">SIDEBOP</span></h3>
+          <div class="est">Event discovery · iPhone</div>
+          <p><b>Can I still make the 8 o’clock show?</b> Sidebop ranks events by start time and how long it takes to get there. Explore Los Angeles, San Diego and the Bay Area.</p>
+          <div class="links">
+            <a class="store" href="https://apps.apple.com/us/app/sidebop/id6791490845">Available on the App Store</a>
+            <a href="https://sidebop.com/">Web guide</a>
+          </div>
+          <svg class="route" viewBox="0 -15 144 130" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <pattern id="streets" width="20" height="14" patternUnits="userSpaceOnUse">
+                <path d="M0 14V0H20" fill="none" stroke="#333e52" stroke-width="1.5"/>
+              </pattern>
+              <linearGradient id="fade">
+                <stop stop-color="#10131a" offset="0"/>
+                <stop stop-color="#10131a" stop-opacity="0" offset=".45"/>
+              </linearGradient>
+            </defs>
+            <path fill="url(#streets)" transform="rotate(-20 70 50)" d="M-24-28h200v160H-24z"/>
+            <path fill="#1b2d2b" stroke="#365149" d="M76-15h80l-39 30H97zM0 82l32-12 34 45H0z"/>
+            <g fill="none" stroke="#46536d" stroke-width="2">
+              <path d="M0 10l31 15h48l35 34h30M5 92h34l27-26h31l26 26h21M71 0v25l-9 9v18"/>
+            </g>
+            <path fill="#202d4b" d="M144 62l-15 4v6l-13 4v8l-18 6v4l-14 6-23 15h83z"/>
+            <path fill="url(#fade)" d="M0-25h144v150H0z"/>
+            <g fill="none" stroke-width="2.5">
+              <path stroke="#c8ff4d" stroke-dasharray="4 3" d="M36 71V54h25V37h24l14 14h10"/>
+              <circle cx="36" cy="71" r="7" stroke="#c8ff4d" opacity=".3"/>
+              <circle cx="36" cy="71" r="3" fill="#c8ff4d" stroke="#10131a" stroke-width="1"/>
+            </g>
+            <path fill="#ff704e" d="M104 25h10v3h4v4h2v8h-3v4h-3v4h-3v4h-4v-4h-3v-4h-3v-4h-3v-8h2v-4h4z"/>
+            <path fill="#10131a" d="M105 32h8v8h-8z"/>
+          </svg>
         </div>
-      </div>
-
-      <div class="win card">
-        <div class="win__bar"><span class="dots"><i></i><i></i><i></i></span> sidebop.ipa <span class="x">✕</span></div>
-        <div class="win__body">
-          <span class="mark mark--sidebop">SIDEBOP</span>
-          <div class="est">source-backed la plans · native ios</div>
-          <p><b>worth stepping out for.</b> A native iPhone guide to source-backed things to do soon in LA, with personalized lanes, venue-aware parking guidance, saves, sharing, and a recommendation inbox that keeps scouting the city. SwiftUI client with a Node/Postgres account and recommendation service.</p>
-          <p class="status">iOS client in development · web guide live</p>
-          <p class="links"><a href="https://sidebop.com">open sidebop</a></p>
-        </div>
-      </div>
-
-      <div class="win card">
-        <div class="win__bar"><span class="dots"><i></i><i></i><i></i></span> dispatch.exe <span class="x">✕</span></div>
-        <div class="win__body">
-          <span class="mark mark--dispatch">DISPATCH</span><span class="chip">a codename</span>
-          <div class="est">controlled workflow · human approval gates</div>
-          <p><b>customer acquisition, under control.</b> An AI-assisted outreach control plane built for a client — their business; I build the software. One controlled workflow with bounded LLM steps, not an agent swarm. Next.js/TypeScript, RDS Postgres behind a Lambda bridge.</p>
-          <p class="status">in production · revenue-generating</p>
-          <p class="links">
-            <a href="https://github.com/kevinshowkat/dispatch-devlog">devlog</a>
-            <a href="https://github.com/kevinshowkat/dispatch-devlog/blob/main/notes/the-bridge-is-a-contract.md">note: the bridge is a contract</a>
-          </p>
-        </div>
-      </div>
+      </article>
     </section>
 
     <section id="tools">
-      <h2>desktop tools</h2>
+      <h2>Tools</h2>
+      <div class="pair">
+        <article class="win card" id="dispatch">
+          <div class="win__bar"><span class="dots"><i></i><i></i><i></i></span> dispatch.exe <span class="x" aria-hidden="true">✕</span></div>
+          <div class="win__body">
+            <h3><span class="mark mark--dispatch">DISPATCH</span></h3>
+            <div class="est">Private client project · Codename</div>
+            <p>I built an outreach tool for a client. Their team reviews AI-assisted drafts, approves messages and tracks which campaigns bring in customers.</p>
+            <div class="links"><a href="https://github.com/kevinshowkat/dispatch-devlog">Engineering notes</a></div>
+          </div>
+        </article>
 
-      <div class="win card">
-        <div class="win__bar"><span class="dots"><i></i><i></i><i></i></span> cue.dmg <span class="x">✕</span></div>
-        <div class="win__body">
-          <span class="mark mark--cue">CUE</span>
-          <div class="est">image-first desktop workstation</div>
-          <p>A desktop app for editing images and trying visual ideas quickly.</p>
-          <p class="links"><a href="https://github.com/kevinshowkat/cue">repository</a></p>
-        </div>
+        <article class="win card" id="cue">
+          <div class="win__bar"><span class="dots"><i></i><i></i><i></i></span> cue.dmg <span class="x" aria-hidden="true">✕</span></div>
+          <div class="win__body">
+            <h3><span class="mark mark--cue">CUE</span></h3>
+            <div class="est">Image editing · macOS</div>
+            <p>An open-source image editor for Mac. Arrange reference images on a canvas, try edits side by side and export to PSD, PNG or JPEG.</p>
+            <div class="links"><a href="https://github.com/kevinshowkat/cue">Source code</a></div>
+          </div>
+        </article>
       </div>
-
-      <ul class="plain">
-        <li><a href="https://github.com/kevinshowkat/brood">brood</a> — an earlier desktop image editor that led to cue (macOS, Tauri, Rust)</li>
-        <li><a href="https://github.com/kevinshowkat/room-edit-lab">room-edit-lab</a> — room-photo edits, overlays, vertical video assembly</li>
-        <li><a href="https://github.com/kevinshowkat/param_forge">param_forge</a> — terminal harness for testing image models</li>
+      <ul class="plain more">
+        <li><a href="https://github.com/kevinshowkat/brood">Brood</a> — the macOS image editor that led to Cue</li>
+        <li><a href="https://github.com/kevinshowkat/room-edit-lab">room-edit-lab</a> — tools for editing room photos and assembling vertical videos</li>
+        <li><a href="https://github.com/kevinshowkat/param_forge">param_forge</a> — a terminal app for comparing image models</li>
       </ul>
     </section>
 
     <section id="receipts">
-      <h2>receipts</h2>
+      <h2>Notes &amp; earlier work</h2>
       <ul class="plain">
-        <li><a href="https://github.com/kevinshowkat/oscillo-vision-reports">oscillo-vision-reports</a> — image-model comparisons with methodology</li>
-        <li><a href="https://github.com/kevinshowkat/meerkat-app/tree/main/notes">meerkat engineering notes</a> · <a href="https://github.com/kevinshowkat/dispatch-devlog/tree/main/notes">dispatch engineering notes</a></li>
-        <li><a href="/llms.txt">llms.txt</a> — machine-readable index of this site</li>
+        <li>Spotify — co-inventor on two US patents for voice interaction with audio ads, <a href="https://patents.google.com/patent/US10878438B2/en">10,878,438</a> and <a href="https://patents.google.com/patent/US11783359B2/en">11,783,359</a></li>
+        <li><a href="https://github.com/kevinshowkat/superjumbo">Wager Town</a> — a sports prediction game for groups of friends</li>
+        <li><a href="https://github.com/kevinshowkat/dispatch-devlog/blob/main/notes/the-bridge-is-a-contract.md">The bridge is a contract</a> — how Dispatch handles database access</li>
+        <li><a href="https://github.com/kevinshowkat/oscillo-vision-reports">Oscillo</a> — comparing image models in preference tests</li>
       </ul>
     </section>
 
     <section id="elsewhere">
-      <h2>elsewhere</h2>
-      <ul class="plain">
-        <li><a href="https://github.com/kevinshowkat">github</a></li>
-        <li><a href="https://www.linkedin.com/in/kshowkat/">linkedin</a></li>
-        <li><a href="https://www.threads.com/@kevinshowkat">threads</a></li>
-        <li><a href="mailto:showkatkevin@gmail.com">showkatkevin@gmail.com</a></li>
-      </ul>
+      <h2>Contact</h2>
+      <div class="links">
+        <a href="mailto:showkatkevin@gmail.com">showkatkevin@gmail.com</a>
+        <a href="https://www.linkedin.com/in/kshowkat/">LinkedIn</a>
+        <a href="https://github.com/kevinshowkat">GitHub</a>
+        <a href="https://www.threads.com/@kevinshowkat">Threads</a>
+      </div>
     </section>
+
+    <div class="stickerfield" aria-hidden="true">
+      <figure class="sticker" title="claude — in the toolbox" style="--r:7deg; --h:46px;"><img src="assets/logos/anthropic-white.svg" alt="Anthropic — Claude, in the toolbox"></figure>
+      <figure class="sticker" title="postgres" style="--r:-6deg; --h:34px;"><img src="assets/logos/postgresql.svg" alt="PostgreSQL"></figure>
+      <figure class="sticker" title="aws — app runner · rds · s3 · lambda" style="--r:5deg; --h:36px;"><img class="inv" src="assets/logos/aws.svg" alt="AWS — App Runner, RDS, S3, Lambda"></figure>
+      <figure class="sticker" title="ios · swiftui" style="--r:-8deg; --h:48px;"><img src="assets/logos/apple-rainbow.svg" alt="Apple — iOS, SwiftUI"></figure>
+      <figure class="sticker" title="stripe" style="--r:8deg; --h:28px;"><img src="assets/logos/stripe.svg" alt="Stripe"></figure>
+      <figure class="sticker" title="code and notes" style="--r:-9deg; --h:38px;"><img src="assets/logos/github-white.svg" alt="GitHub — code and notes"></figure>
+      <figure class="sticker" title="gemini" style="--r:4deg; --h:36px;"><img src="assets/logos/google-retro.svg" alt="Google — Gemini"></figure>
+      <figure class="sticker" title="rust · tauri · macos" style="--r:-6deg; --h:34px;"><img src="assets/logos/rust-white.svg" alt="Rust — desktop apps"></figure>
+      <figure class="sticker" title="codex · agents sdk" style="--r:5deg; --h:30px;"><img class="inv" src="assets/logos/openai.svg" alt="OpenAI — Codex and the Agents SDK"></figure>
+      <figure class="sticker" title="square, inc." style="--r:-5deg; --h:18px;"><img class="inv" src="assets/logos/square.svg" alt="Square"></figure>
+      <figure class="sticker" title="vercel — hosting" style="--r:6deg; --h:26px;"><img src="assets/logos/vercel-white.svg" alt="Vercel — hosting"></figure>
+      <figure class="sticker" title="node 22" style="--r:-7deg; --h:32px;"><img src="assets/logos/nodejs-green.svg" alt="Node.js 22"></figure>
+    </div>
 
     <div class="checker" aria-hidden="true"></div>
     <footer>
-      <span>© 2026 kevin showkat</span>
-      <span>static html. privacy-friendly analytics.</span>
-      <span>west hollywood, ca</span>
-      <span>best viewed at any resolution</span>
-      <span>you are visitor <span class="counter"><b>0</b><b>0</b><b>1</b><b>3</b><b>3</b><b>7</b></span></span>
+      <span>© 2026 Kevin Showkat</span>
+      <a href="/llms.txt">llms.txt</a>
+      <a href="#top">back to top ↑</a>
     </footer>
-  </div>
+  </main>
 </body>
 </html>

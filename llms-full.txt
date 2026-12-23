@@ -11,6 +11,10 @@ Kevin is a product manager in Los Angeles. His work spans advertising, search an
 - [Web guide](https://sidebop.com/)
 - [App Store listing and version history](https://apps.apple.com/us/app/sidebop/id6791490845)
 
+## Writing
+
+In [Twelve showtimes. How many choices?](https://kevinshowkat.github.io/notes/twelve-showtimes/), Kevin compares three ways to group 6,046 Los Angeles movie showtimes in Sidebop. The seven-day offline comparison measures how the mix of listings changes when each screening, each title at a theater or each film gets a row.
+
 ## Tools
 
 - [Dispatch engineering notes](https://github.com/kevinshowkat/dispatch-devlog) describe a private client project under a codename. The team reviews drafts, approves outreach and tracks campaign results. Read [The bridge is a contract](https://github.com/kevinshowkat/dispatch-devlog/blob/main/notes/the-bridge-is-a-contract.md) for the database access design.

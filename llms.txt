@@ -16,6 +16,7 @@
 
 ## Projects and notes
 
+- [Twelve showtimes. How many choices?](https://kevinshowkat.github.io/notes/twelve-showtimes/) is an interactive essay on grouping movie listings in Sidebop.
 - [Dispatch](https://github.com/kevinshowkat/dispatch-devlog) documents the design of a private outreach tool.
 - [Cue](https://github.com/kevinshowkat/cue) is an open-source image editor for Mac.
 - [Brood](https://github.com/kevinshowkat/brood) is an earlier editor that uses reference images.
